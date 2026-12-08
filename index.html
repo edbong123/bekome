@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Become</title>
-<meta name="claude:search" content="Homepage draft for Become, a service that helps people learn real-life skills like flying, tennis, golf and driving by blending online practice with real coaching, guided by AI. A long cinematic scroll page with a star-field hero, skill cards with photos, an animated learning loop, results and a closing call to set your goal.">
+<meta name="claude:search" content="Homepage draft for Become, a service that helps people learn real-life skills like flying, tennis, golf and driving by blending online practice with real coaching, guided by AI. A long cinematic scroll page with a star-field hero, a bold one-line promise, skill cards with photos, an animated learning loop, results and stories.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -92,7 +92,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .ph-note{position:absolute;left:16px;right:16px;top:14px;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:rgba(255,255,255,.72);line-height:1.4}
 
 /* hero */
-.hero{height:calc(var(--vh) * 2.4)}
+.hero{height:calc(var(--vh) * 1.5)}
 .hero .stage{background:var(--night)}
 #stars{position:absolute;inset:0;width:100%;height:100%}
 .hero .c2{position:absolute;inset:0;display:grid;place-items:center;opacity:0;color:#fff}
@@ -100,6 +100,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero-cta .btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .hero-cta .promise{font-size:14.5px;color:#fff;background:rgba(20,14,30,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 14px;border-radius:2px;text-align:center}
 @media (max-width:520px){.hero-cta .btns .btn{width:100%}.hero-cta .btns{width:100%;max-width:340px}}
+
+/* bold subline */
+.bold-line{background:var(--cream);padding-block:clamp(90px,14vw,170px)}
+.bold-line p{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7.4vw,112px);line-height:1;letter-spacing:-0.04em;max-width:13ch;text-wrap:balance}
+.bold-line em{font-style:italic;color:var(--flame);white-space:nowrap}
 
 /* proof strip */
 .proof{background:var(--night);color:#fff;padding-block:56px;border-top:1px solid rgba(255,255,255,.08)}
@@ -112,20 +117,23 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* skills: image cards */
 .skills{background:var(--cream)}
 .skill-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
-.skill{position:relative;aspect-ratio:3/4;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:#1d1f1c}
+.skill{position:relative;aspect-ratio:3/4.3;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:#1d1f1c}
 .skill .pic{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
 .skill::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,6,5,.88) 0%,rgba(8,6,5,.3) 45%,rgba(8,6,5,0) 70%)}
 .skill:hover .pic,.skill:focus-visible .pic{transform:scale(1.06)}
-.skill > *:not(.pic){position:relative;z-index:1}
+.skill > h3,.skill > p{position:relative;z-index:1}
 .skill h3{font-size:clamp(28px,2.6vw,36px);line-height:1}
 .skill .goal{font-size:15px;margin-top:8px;opacity:.92}
+.skill .mentor{font-size:13.5px;line-height:1.4;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.85)}
+.skill .mentor b{font-weight:600;color:#fff}
+.skill .mentor .tbd{font-weight:500;font-family:var(--mono);font-size:11px;letter-spacing:.04em;border:1px dashed rgba(255,255,255,.6);border-radius:4px;padding:0 5px}
 .skill .test{margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
 .skill .go{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;z-index:2;transition:background .25s}
 .skill:hover .go{background:var(--flame)}
 .skill .ph-note{right:64px}
 .skills .under{margin-top:36px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--ash);font-size:17px}
 @media (max-width:1000px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.skill{padding:14px;border-radius:14px}.skill .goal{font-size:13px}.skill h3{font-size:21px}.skill .ph-note{display:none}.skill .go{width:32px;height:32px;top:10px;right:10px}}
+@media (max-width:520px){.skill-grid{grid-template-columns:1fr;gap:12px}.skill{aspect-ratio:5/4}.skill{padding:14px;border-radius:14px}.skill .goal{font-size:13px}.skill h3{font-size:21px}.skill .mentor{font-size:12px;margin-top:8px;padding-top:8px}.skill .ph-note{display:none}.skill .go{width:32px;height:32px;top:10px;right:10px}}
 
 /* problem: rotating word */
 .problem{background:var(--white)}
@@ -266,9 +274,6 @@ footer a{text-decoration:none}
 footer a:hover{color:var(--ink)}
 footer .brand{color:var(--ink)}
 
-.fcta{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:80;box-shadow:0 14px 34px -10px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .35s,transform .35s}
-.fcta.on{opacity:1;transform:none;pointer-events:auto}
-@media (max-width:520px){.fcta{left:16px;right:16px}}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;max-width:calc(100vw - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
@@ -294,7 +299,6 @@ footer .brand{color:var(--ink)}
       <a href="#stories">Stories</a>
       <a href="#coaches">For coaches</a>
     </nav>
-    <div class="r"><a class="l" href="#" data-toast="Sign in opens in the live product.">Sign in</a><a class="btn" href="#final">Set your goal</a></div>
   </div>
 </header>
 
@@ -309,7 +313,7 @@ footer .brand{color:var(--ink)}
   <a href="#results" aria-label="Results"></a>
   <a href="#stories" aria-label="Stories"></a>
   <a href="#coaches" aria-label="For coaches"></a>
-  <a href="#final" aria-label="Set your goal"></a>
+  <a href="#final" aria-label="Closing"></a>
 </nav>
 
 <main id="top">
@@ -319,15 +323,18 @@ footer .brand{color:var(--ink)}
   <div class="stage">
     <div class="layer" id="h1" style="background-image:url(img/s-night.webp)"><video id="heroVid" src="vid/hero-sky.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
     <canvas id="stars" aria-hidden="true"></canvas>
-    <div class="layer" id="h2" style="background-image:url(img/s-clouds.webp);opacity:0"><video src="vid/clouds-loop.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
     <div class="shade" style="background:radial-gradient(ellipse at center,rgba(5,10,8,.35),rgba(5,10,8,0) 70%)"></div>
     <div class="copy" id="hc1"><h1>Become the best you can&nbsp;be.</h1></div>
-    <div class="c2" id="hc2"><div class="copy" style="color:#1d1a17"><h2>A faster, cheaper way to learn real-life skills.</h2></div></div>
     <div class="hero-cta" id="heroCta">
-      <div class="btns"><a class="btn" href="#final">Set your goal</a><a class="btn ghost" href="#how">See how it works</a></div>
+      <div class="btns"><a class="btn ghost" href="#how">See how it works</a></div>
       <p class="promise">Set your goal. We get you there, and prove it in the real world.</p>
     </div>
   </div>
+</section>
+
+<!-- 1b. SUBLINE as bold text -->
+<section class="bold-line" aria-label="What Become is">
+  <div class="wrap"><p data-rv>A faster, cheaper way to learn <em>real-life skills.</em></p></div>
 </section>
 
 <!-- 2. PROOF STRIP. PLACEHOLDER figures. -->
@@ -505,7 +512,7 @@ footer .brand{color:var(--ink)}
     <div class="copy">
       <h2>Become the best you can be.</h2>
       <p>Pick a goal. Practice smart. Prove it live.</p>
-      <div class="btns"><a class="btn" href="#" data-toast="Goal setup opens in the live product.">Set your goal</a><a class="btn ghost" href="#skills">Browse skills</a></div>
+      <div class="btns"><a class="btn ghost" href="#skills">Browse skills</a></div>
       <p class="small">Works in the AI tools you already use, like Claude. Your data stays yours.</p>
     </div>
   </div>
@@ -521,21 +528,20 @@ footer .brand{color:var(--ink)}
   </div>
 </footer>
 
-<a class="btn fcta" id="fcta" href="#final">Set your goal</a>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 {
 /* PLACEHOLDER content: photo briefs follow the people-centric, high-production direction. */
 const SKILLS=[
-  {n:'Pilot',g:'Fly solo, then get your license',t:'FAA checkride',img:'img/s-instr.webp'},
-  {n:'Tennis',g:'Move up a level',t:'UTR or DUPR rating',art:'art-f',ph:'Player mid-serve, coach in soft focus'},
-  {n:'Golfer',g:'Break 90',t:'Handicap',art:'art-b',ph:'Hands and club at the top of the swing'},
-  {n:'Driver',g:'Pass your test first time',t:'Driving test',art:'art-c',ph:'Young driver, instructor in the passenger seat'},
-  {n:'Skier',g:'Ski black runs with confidence',t:'Level test',art:'art-e',ph:'Skier carving fresh snow, instructor behind'},
-  {n:'Tradesperson',g:'Get licensed',t:'Licensing exam',art:'art-d',ph:'Electrician at work, mentor checking the panel'},
-  {n:'Musician',g:'Pass your next grade',t:'Graded exam',art:'art-a',ph:'Cellist in rehearsal, teacher leaning in'},
-  {n:'Speaker',g:'Speak with confidence',t:'CEFR or IELTS exam',art:'art-f',ph:'Two people in a cafe, mid-conversation'}
+  {n:'Pilot',g:'Fly solo, then get your license',t:'FAA checkride',img:'img/s-instr.webp',m:['Learn to fly with','Rich Stowell','and 17 other world-class master CFIs.']},
+  {n:'Tennis',g:'Move up a level',t:'UTR or DUPR rating',art:'art-f',ph:'Player mid-serve, coach in soft focus',m:['Learn with',null,'and 11 other top tennis and padel coaches.']},
+  {n:'Golfer',g:'Break 90',t:'Handicap',art:'art-b',ph:'Hands and club at the top of the swing',m:['Learn with',null,'and 9 other PGA teaching pros.']},
+  {n:'Driver',g:'Pass your test first time',t:'Driving test',art:'art-c',ph:'Young driver, instructor in the passenger seat',m:['Learn with',null,'and 24 other top-rated driving instructors.']},
+  {n:'Skier',g:'Ski black runs with confidence',t:'Level test',art:'art-e',ph:'Skier carving fresh snow, instructor behind',m:['Learn with',null,'and 8 other certified ski coaches.']},
+  {n:'Tradesperson',g:'Get licensed',t:'Licensing exam',art:'art-d',ph:'Electrician at work, mentor checking the panel',m:['Learn with',null,'and 14 other master electricians.']},
+  {n:'Musician',g:'Pass your next grade',t:'Graded exam',art:'art-a',ph:'Cellist in rehearsal, teacher leaning in',m:['Learn with',null,'and 12 other conservatory teachers.']},
+  {n:'Speaker',g:'Speak with confidence',t:'CEFR or IELTS exam',art:'art-f',ph:'Two people in a cafe, mid-conversation',m:['Learn with',null,'and 30 other certified language coaches.']}
 ];
 const RESULTS={
   Flying:[['30','%','fewer flights to first solo'],['20','%','fewer hours to a license'],['1,400','$','saved per goal on average']],
@@ -564,7 +570,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-toast]');i
 /* skills */
 document.getElementById('skillGrid').innerHTML=SKILLS.map((s,i)=>'<a class="skill" href="#" data-toast="The '+esc(s.n.toLowerCase())+' page is next." data-rv style="transition-delay:'+(i%4*.07)+'s">'+
   (s.img?'<span class="pic" style="background-image:url('+s.img+')"></span>':'<span class="pic '+s.art+'"></span><span class="ph-note">Placeholder: '+esc(s.ph)+'</span>')+
-  '<span class="go" aria-hidden="true">&#8594;</span><h3>'+esc(s.n)+'</h3><p class="goal">'+esc(s.g)+'</p><p class="test">'+esc(s.t)+'</p></a>').join('');
+  '<span class="go" aria-hidden="true">&#8594;</span><h3>'+esc(s.n)+'</h3><p class="goal">'+esc(s.g)+'</p><p class="mentor">'+esc(s.m[0])+' '+(s.m[1]?'<b>'+esc(s.m[1])+'</b>':'<b class="tbd">Coach name</b>')+' '+esc(s.m[2])+'</p><p class="test">'+esc(s.t)+'</p></a>').join('');
 
 /* rotating word */
 const rot=[...document.querySelectorAll('#rot span')];let ri=0;
@@ -615,28 +621,23 @@ sizeStars();drawStars(0);
 const heroVid=document.getElementById('heroVid');if(reduce&&heroVid){heroVid.removeAttribute('autoplay');heroVid.pause()}
 
 /* scroll engine (ported from the flight school V4 page) */
-const nav=document.getElementById('nav'),heroCta=document.getElementById('heroCta'),hero=document.getElementById('hero'),h1=document.getElementById('h1'),h2=document.getElementById('h2'),hc1=document.getElementById('hc1'),hc2=document.getElementById('hc2');
+const nav=document.getElementById('nav'),heroCta=document.getElementById('heroCta'),hero=document.getElementById('hero'),h1=document.getElementById('h1'),hc1=document.getElementById('hc1');
 const chapters=[...document.querySelectorAll('.chapter')],scenes=[...document.querySelectorAll('.storm,.quote,.final')];
 const loopSec=document.getElementById('how'),pars=[...document.querySelectorAll('[data-par]')];
 const prog=document.getElementById('progress'),dots=document.getElementById('dots'),dotLinks=[...dots.querySelectorAll('a')];
 const dotTargets=dotLinks.map(a=>document.querySelector(a.getAttribute('href')));
 const counters=[...document.querySelectorAll('[data-count]')];let counted=false;
-const darkEls=[...document.querySelectorAll('[data-dark],.proof')],fcta=document.getElementById('fcta');
-const hideF=[document.getElementById('final'),document.getElementById('coaches')];
+const darkEls=[...document.querySelectorAll('[data-dark],.proof')];
 const proof=document.querySelector('.proof');
 let sy=window.scrollY,off=0;
 const Rr=el=>{const r=el.getBoundingClientRect();return {top:r.top+off,height:r.height,bottom:r.bottom+off}};
 const prog01=el=>{const r=Rr(el),len=r.height-vh;return len>0?clamp(-r.top/len,0,1):0};
 function frame(){
   const y=window.scrollY,p=prog01(hero);
-  if(!reduce){h1.style.transform='scale('+(1+p*.18)+')';h2.style.transform='scale('+(1.12-p*.12)+')'}
-  const x=range(p,.3,.62);h2.style.opacity=x;cv.style.opacity=(1-x)*.45;starsOn=x<1;
-  if(heroVid){if(x>=1&&!heroVid.paused)heroVid.pause();else if(x<1&&heroVid.paused&&!reduce)heroVid.play().catch(()=>{})}
-  hc1.style.opacity=1-range(p,.12,.36);hc1.style.transform='translateY('+(-p*80)+'px)';hc1.style.filter='blur('+(range(p,.12,.36)*8)+'px)';
-  const co=1-range(p,.8,.97);heroCta.style.opacity=co;heroCta.style.transform='translateY('+((1-co)*-30)+'px)';heroCta.style.pointerEvents=co<.2?'none':'auto';
-  const hf=hideF.some(el=>{const r=el.getBoundingClientRect();return r.top<vh*.9&&r.bottom>vh*.1});
-  fcta.classList.toggle('on',co<.2&&!hf);
-  const c2=range(p,.55,.78);hc2.style.opacity=c2;hc2.style.transform='translateY('+((1-c2)*40)+'px)';
+  if(!reduce)h1.style.transform='scale('+(1+p*.18)+')';
+  cv.style.opacity=.45;
+  hc1.style.opacity=1-range(p,.35,.85);hc1.style.transform='translateY('+(-p*80)+'px)';hc1.style.filter='blur('+(range(p,.35,.85)*8)+'px)';
+  const co=1-range(p,.2,.6);heroCta.style.opacity=co;heroCta.style.transform='translateY('+((1-co)*-30)+'px)';heroCta.style.pointerEvents=co<.2?'none':'auto';
   chapters.forEach((ch,i)=>{
     const rr=ch.getBoundingClientRect(),r=Rr(ch),st=ch.firstElementChild,layer=st.querySelector('.layer'),copy=st.querySelector('.copy');
     const enter=i===0?1:clamp((vh-r.top)/(vh*.85),0,1);
