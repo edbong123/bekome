@@ -1,4 +1,4 @@
-# Bekome: home page draft
+# Become: home page draft (v1)
 
 Static HTML, no build step. Visual system and scroll motion ported from the 21st Century Flight School V4 mockup.
 
@@ -12,7 +12,7 @@ Open http://localhost:8000
 
 ## Structure
 
-Hero (night sky to clouds crossfade, twinkling stars), statement scene, 4 pinned chapters, value props over clouds, how it works, pinned horizontal paths track, animated stats, quote scene, email signup, closing CTA.
+Hero, proof strip, skill cards, problem (rotating word), solution chapters, pinned loop diagram, proven live, three parts, results tabs, paired stories, for coaches, closing CTA. Copy follows the "Become: Website Narrative" doc.
 
 ## Motion
 

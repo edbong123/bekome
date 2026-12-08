@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bekome</title>
+<title>Become</title>
+<meta name="claude:search" content="Homepage draft for Become, a service that helps people learn real-life skills like flying, tennis, golf and driving by blending online practice with real coaching, guided by AI. A long cinematic scroll page with a star-field hero, skill cards with photos, an animated learning loop, results and a closing call to set your goal.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Bekome home page draft. Visual system and motion ported from the 21st Century Flight School V4 mockup.
-   Copy marked PLACEHOLDER is draft text until Bekome's positioning is confirmed. */
+/* VOICE: confident, human, cinematic. Same studio as the 21st Century Flight School V4 mockup.
+   IDEA: a film about people becoming who they want to be; each section is a scene.
+   PICTURE: people mid-skill with their coach (placeholder photos and gradients until the shoot).
+   COLOUR and TYPE: cream, night, flame accent, gold; Source Serif 4 light for voice, Inter for body.
+   LAYOUT: pinned full-screen scenes alternate with calm content bands. Copy from the "Become: Website Narrative" doc. */
 :root{
   color-scheme:light;
   --cream:#fbfaf6; --white:#ffffff; --ink:#141414; --ash:#5f5e5a; --line:rgba(20,20,20,.1);
@@ -20,7 +24,7 @@
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
   --vh:100svh;
 }
-*{box-sizing:border-box}
+*{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -28,18 +32,19 @@ img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:300;letter-spacing:-0.02em;margin:0;text-wrap:balance}
 p{margin:0}
-button,input{font:inherit;color:inherit}
+button{font:inherit;color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:13px 24px;font:600 15px var(--sans);text-decoration:none;background:var(--flame);color:#fff;border:0;cursor:pointer;transition:transform .2s ease,background .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:13px 24px;font:600 15px var(--sans);text-decoration:none;background:var(--flame);color:#fff;border:0;cursor:pointer;transition:background .2s}
 .btn:hover{background:#d4561f}
 .btn.ghost{background:rgba(20,14,30,.35);border:1px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .btn.ghost:hover{background:rgba(20,14,30,.5)}
 .btn.line{background:transparent;color:var(--ink);border:1px solid rgba(20,20,20,.25)}
 .btn.line:hover{background:rgba(20,20,20,.05)}
-.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.sample{display:inline-block;font-family:var(--mono);font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;background:#fff3c4;color:#6b5300;border:1px solid #e9d27a;border-radius:4px;padding:1px 6px;vertical-align:middle;line-height:1.5;text-shadow:none}
 .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--flame)}
 .sec{padding-block:120px}
-.sec-head{max-width:760px}
+.sec-head{max-width:780px}
 .sec-head h2{font-size:clamp(36px,4.8vw,64px);line-height:1.04;margin-top:14px}
 .sec-head p{color:var(--ash);font-size:18px;margin-top:16px;max-width:56ch}
 
@@ -48,13 +53,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:80;transition:background .4s,color .4s,box-shadow .4s;color:#fff}
 .nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
 .nav.solid{background:rgba(251,250,246,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:22px;font-weight:400;letter-spacing:-0.02em;text-decoration:none;white-space:nowrap}
-.brand i{width:10px;height:10px;border-radius:50%;background:var(--flame);display:block}
-.nav .menu{display:flex;gap:20px;font-size:13.5px;opacity:.88}
+.brand{display:flex;align-items:center;gap:9px;font-family:var(--serif);font-size:24px;font-weight:400;letter-spacing:-0.03em;text-decoration:none;white-space:nowrap}
+.brand i{width:9px;height:9px;border-radius:50%;background:var(--flame);display:block;margin-top:4px}
+.nav .menu{display:flex;gap:22px;font-size:13.5px;opacity:.88}
 .nav .menu a{text-decoration:none;white-space:nowrap}
-.nav .r{margin-left:auto;display:flex;gap:16px;align-items:center;font-size:14px}
+.nav .r{margin-left:auto;display:flex;gap:18px;align-items:center;font-size:14px}
+.nav .r .l{text-decoration:none;opacity:.85}
 .nav .btn{padding:8px 16px;font-size:13.5px;white-space:nowrap}
-@media (max-width:900px){.nav .menu{display:none}}
+@media (max-width:960px){.nav .menu{display:none}}
+@media (max-width:520px){.nav .r .l{display:none}}
 
 .progress{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:2px;background:var(--flame);width:100%;transform-origin:0 50%;transform:scaleX(0);z-index:85}
 .dots{position:fixed;left:max(14px,env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%);display:grid;gap:10px;z-index:70}
@@ -69,17 +76,20 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .layer{position:absolute;inset:-2%;background-size:cover;background-position:center;will-change:transform,opacity;backface-visibility:hidden;transform:translateZ(0)}
 .layer video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .shade{position:absolute;inset:0;pointer-events:none}
-.copy{position:relative;padding-inline:24px;max-width:900px;will-change:transform,opacity,filter}
-.copy h1{font-size:clamp(44px,7vw,104px);line-height:1;letter-spacing:-0.035em}
+.copy{position:relative;padding-inline:24px;max-width:920px;will-change:transform,opacity,filter}
+.copy h1{font-size:clamp(46px,7.4vw,112px);line-height:.98;letter-spacing:-0.04em}
 .copy h2{font-size:clamp(38px,5.6vw,84px);line-height:1.02;letter-spacing:-0.03em}
-.copy p{font-size:clamp(16px,1.5vw,19px);max-width:44ch;margin:20px auto 0;opacity:.9}
+.copy p{font-size:clamp(16px,1.5vw,19px);max-width:46ch;margin:20px auto 0;opacity:.92}
 .copy .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
 
-/* placeholder art for scenes without photography yet: warm gradients in the brand palette */
+/* placeholder art: warm gradients standing in for photography */
 .art-a{background:radial-gradient(ellipse 80% 60% at 30% 70%,#f2c27a 0%,rgba(242,194,122,0) 60%),radial-gradient(ellipse 70% 70% at 80% 20%,#e8642c 0%,rgba(232,100,44,0) 60%),linear-gradient(160deg,#2a1d2e,#0d1410)}
 .art-b{background:radial-gradient(ellipse 70% 60% at 70% 60%,#7aa6a0 0%,rgba(122,166,160,0) 60%),radial-gradient(ellipse 60% 50% at 20% 30%,#f2c27a 0%,rgba(242,194,122,0) 55%),linear-gradient(200deg,#16261f,#0d1410)}
 .art-c{background:radial-gradient(ellipse 70% 60% at 50% 80%,#e8642c 0%,rgba(232,100,44,0) 60%),radial-gradient(ellipse 80% 60% at 50% 10%,#3b4a7a 0%,rgba(59,74,122,0) 65%),linear-gradient(180deg,#141a2e,#0d1410)}
 .art-d{background:radial-gradient(ellipse 60% 60% at 25% 40%,#f7d9a8 0%,rgba(247,217,168,0) 60%),radial-gradient(ellipse 70% 60% at 80% 75%,#b8573a 0%,rgba(184,87,58,0) 60%),linear-gradient(140deg,#2b2320,#0d1410)}
+.art-e{background:radial-gradient(ellipse 70% 60% at 60% 30%,#cfe3ea 0%,rgba(207,227,234,0) 60%),radial-gradient(ellipse 60% 60% at 20% 80%,#6f8fb3 0%,rgba(111,143,179,0) 60%),linear-gradient(170deg,#24344a,#0d1410)}
+.art-f{background:radial-gradient(ellipse 70% 60% at 30% 30%,#e9b26a 0%,rgba(233,178,106,0) 60%),radial-gradient(ellipse 60% 60% at 80% 80%,#5d7a52 0%,rgba(93,122,82,0) 60%),linear-gradient(150deg,#2a2a1a,#0d1410)}
+.ph-note{position:absolute;left:16px;right:16px;top:14px;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:rgba(255,255,255,.72);line-height:1.4}
 
 /* hero */
 .hero{height:calc(var(--vh) * 2.4)}
@@ -91,90 +101,163 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero-cta .promise{font-size:14.5px;color:#fff;background:rgba(20,14,30,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 14px;border-radius:2px;text-align:center}
 @media (max-width:520px){.hero-cta .btns .btn{width:100%}.hero-cta .btns{width:100%;max-width:340px}}
 
-/* statement scene + chapters */
+/* proof strip */
+.proof{background:var(--night);color:#fff;padding-block:56px;border-top:1px solid rgba(255,255,255,.08)}
+.proof .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.proof b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(40px,4.6vw,64px);line-height:1;letter-spacing:-0.04em;font-variant-numeric:tabular-nums}
+.proof .grid span{display:block;margin-top:10px;font-size:14px;color:rgba(255,255,255,.72)}
+.proof .note{margin-top:28px;font-size:13px;color:rgba(255,255,255,.5)}
+@media (max-width:760px){.proof .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}}
+
+/* skills: image cards */
+.skills{background:var(--cream)}
+.skill-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.skill{position:relative;aspect-ratio:3/4;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:#1d1f1c}
+.skill .pic{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.skill::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,6,5,.88) 0%,rgba(8,6,5,.3) 45%,rgba(8,6,5,0) 70%)}
+.skill:hover .pic,.skill:focus-visible .pic{transform:scale(1.06)}
+.skill > *:not(.pic){position:relative;z-index:1}
+.skill h3{font-size:clamp(28px,2.6vw,36px);line-height:1}
+.skill .goal{font-size:15px;margin-top:8px;opacity:.92}
+.skill .test{margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.skill .go{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;z-index:2;transition:background .25s}
+.skill:hover .go{background:var(--flame)}
+.skill .ph-note{right:64px}
+.skills .under{margin-top:36px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--ash);font-size:17px}
+@media (max-width:1000px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.skill{padding:14px;border-radius:14px}.skill .goal{font-size:13px}.skill h3{font-size:21px}.skill .ph-note{display:none}.skill .go{width:32px;height:32px;top:10px;right:10px}}
+
+/* problem: rotating word */
+.problem{background:var(--white)}
+.problem h2{font-size:clamp(40px,6vw,92px);line-height:1;letter-spacing:-0.04em;max-width:14ch}
+.rot{display:inline-grid;vertical-align:bottom}
+.rot span{grid-area:1/1;color:var(--flame);font-style:italic;transition:opacity .6s,transform .6s,filter .6s;white-space:nowrap}
+.rot span:not(.on){opacity:0;transform:translateY(.35em);filter:blur(6px)}
+.prob-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;margin-top:56px;align-items:end}
+.prob-grid p{font-size:19px;color:var(--ash);max-width:52ch}
+.week{display:grid;gap:14px}
+.week .row{display:flex;align-items:center;gap:16px}
+.week .bar{height:14px;border-radius:7px;background:var(--flame);transform-origin:0 50%}
+.week .bar.off{background:var(--soft);border:1px solid var(--line)}
+.week .lab{font-size:14px;color:var(--ash);white-space:nowrap}
+.week b{font-family:var(--serif);font-weight:300;font-size:44px;line-height:1;min-width:2.6ch;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.prob-grid{grid-template-columns:1fr;gap:40px}}
+
+/* solution: statement + chapters */
 .storm{height:calc(var(--vh) * 1.7)}
 .storm .stage{place-items:center start;text-align:left}
-.storm .copy{margin-left:max(24px,7vw);max-width:620px;padding-inline:0;margin-bottom:18vh}
-.storm .shade{background:linear-gradient(90deg,rgba(20,14,24,.55) 0%,rgba(20,14,24,.2) 45%,rgba(20,14,24,0) 70%)}
-.storm h2{font-size:clamp(44px,6vw,92px);line-height:1;letter-spacing:-0.035em;font-weight:400;text-shadow:0 2px 40px rgba(0,0,0,.45);max-width:12ch}
-@media (max-width:760px){.storm .stage{place-items:start start}.storm .copy{margin:18vh 20px 0}}
+.storm .copy{margin-left:max(24px,7vw);max-width:680px;padding-inline:0}
+.storm .shade{background:linear-gradient(90deg,rgba(20,14,24,.6) 0%,rgba(20,14,24,.2) 50%,rgba(20,14,24,0) 75%)}
+.storm h2{font-size:clamp(44px,6vw,92px);line-height:1;letter-spacing:-0.035em;font-weight:400;text-shadow:0 2px 40px rgba(0,0,0,.45)}
+.storm p{margin-left:0}
+@media (max-width:760px){.storm .stage{place-items:center start}.storm .copy{margin:0 20px}}
+.chapters{position:relative}
 .chapter{height:calc(var(--vh) * 2);margin-top:calc(var(--vh) * -1)}
 .chapter:first-of-type{margin-top:0}
-.chapters{position:relative}
 .chapter .shade{background:radial-gradient(ellipse 60% 45% at center,rgba(10,10,14,.5) 0%,rgba(10,10,14,.1) 100%),linear-gradient(0deg,rgba(10,10,14,.35),transparent 40%)}
 .chapter .copy h2{font-weight:400;text-shadow:0 2px 40px rgba(0,0,0,.55)}
 .chapter .copy p{font-weight:500;text-shadow:0 1px 16px rgba(0,0,0,.6)}
 .chapter .count{position:absolute;right:max(24px,env(safe-area-inset-right,0px));bottom:calc(28px + env(safe-area-inset-bottom,0px));font-family:var(--mono);font-size:12px;letter-spacing:.12em;opacity:.8}
+.chapter .ph-note{top:auto;bottom:calc(28px + env(safe-area-inset-bottom,0px));left:max(24px,env(safe-area-inset-left,0px));right:auto;max-width:40ch;text-align:left}
 
-/* props over clouds */
+/* the loop: pinned, ring fills with scroll */
+.loop{height:calc(var(--vh) * 3.6)}
+.loop .stage{background:var(--cream);color:var(--ink);text-align:left;place-items:center}
+.loop-in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;width:100%}
+.loop h2{font-size:clamp(36px,4.6vw,64px);line-height:1.04;margin-top:14px}
+.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:4px}
+.steps li{padding:14px 0 14px 22px;border-left:2px solid var(--line);transition:border-color .4s,opacity .4s;opacity:.4}
+.steps li.on{border-color:var(--flame);opacity:1}
+.steps h3{font-size:24px;line-height:1.15}
+.steps p{color:var(--ash);font-size:15.5px;margin-top:6px;max-height:0;overflow:hidden;transition:max-height .5s}
+.steps li.on p{max-height:120px}
+.ring{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ring .mid{position:absolute;inset:26%;display:grid;place-items:center;text-align:center}
+.ring .mid b{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.05}
+.ring .mid span{display:block;font-size:14px;color:var(--ash);margin-top:8px}
+.node circle{transition:fill .4s,r .4s}
+.node text{font:500 13px var(--sans);fill:var(--ash);transition:fill .4s}
+.node.on text{fill:var(--ink)}
+@media (max-width:860px){.loop-in{grid-template-columns:1fr;gap:12px}.ring{max-width:300px;order:-1}.loop .copyl h2{font-size:30px}.steps{margin-top:16px}.steps li{padding:8px 0 8px 16px}.steps h3{font-size:19px}.node text{font-size:16px}}
+@media (max-height:700px) and (max-width:860px){.ring{max-width:210px}}
+
+/* proven: quote-style scene */
+.quote{height:calc(var(--vh) * 1.7)}
+.quote .stage{place-items:center start;text-align:left}
+.quote .copy{margin-left:max(24px,7vw);max-width:600px;padding-inline:0}
+.quote .shade{background:linear-gradient(90deg,rgba(15,10,8,.78) 0%,rgba(15,10,8,.4) 45%,rgba(15,10,8,0) 70%)}
+.quote h2{font-weight:400;font-size:clamp(36px,4.8vw,68px);text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.quote p{margin-left:0}
+.quote .tests{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.quote .tests span{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.2)}
+.quote .live{display:block;margin-top:28px;font-family:var(--serif);font-size:28px;color:var(--gold)}
+@media (max-width:760px){.quote .stage{place-items:end start}.quote .copy{margin:0 20px calc(56px + env(safe-area-inset-bottom,0px))}.quote .shade{background:linear-gradient(0deg,rgba(15,10,8,.85) 0%,rgba(15,10,8,.35) 55%,rgba(15,10,8,0) 80%)}}
+
+/* three parts: glass over clouds */
 .props-sec{position:relative;padding-block:140px;overflow:hidden}
 .props-sec .bg{position:absolute;inset:-10% 0;background:url(img/s-clouds.webp) center/cover;will-change:transform}
 .props-sec .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--cream) 0%,rgba(251,250,246,0) 22%,rgba(251,250,246,0) 78%,var(--cream) 100%)}
+.props-sec .sec-head{position:relative;margin-bottom:48px}
 .props{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.prop{background:var(--glass);backdrop-filter:blur(18px) saturate(130%);-webkit-backdrop-filter:blur(18px) saturate(130%);border:1px solid rgba(255,255,255,.7);border-radius:22px;padding:48px 36px;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 30px 60px -30px rgba(80,50,30,.25)}
-.prop h3{font-size:clamp(38px,4vw,56px);line-height:1;letter-spacing:-0.03em}
+.prop{background:var(--glass);backdrop-filter:blur(18px) saturate(130%);-webkit-backdrop-filter:blur(18px) saturate(130%);border:1px solid rgba(255,255,255,.7);border-radius:22px;padding:44px 34px;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 30px 60px -30px rgba(80,50,30,.25)}
+.prop h3{font-size:clamp(38px,4vw,54px);line-height:1;letter-spacing:-0.03em}
 .prop p{color:var(--ash);font-size:17px;margin-top:16px}
 .prop .mark{width:36px;height:2px;background:var(--flame);margin-bottom:auto}
-@media (max-width:860px){.props{grid-template-columns:1fr}.prop{min-height:260px}}
+.props-sec .line{position:relative;text-align:center;margin-top:48px;font-family:var(--serif);font-size:clamp(24px,2.6vw,34px)}
+@media (max-width:860px){.props{grid-template-columns:1fr}.prop{min-height:240px}}
 
-/* how it works */
-.how3{background:var(--white)}
-.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:64px}
-.step3{border-top:1px solid var(--line);padding-top:24px;position:relative}
-.step3::before{content:"";position:absolute;top:-1px;left:0;height:2px;width:48px;background:var(--flame)}
-.step3 .n{font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--ash)}
-.step3 h3{font-size:clamp(26px,2.6vw,34px);line-height:1.1;margin:12px 0 12px}
-.step3 p{color:var(--ash)}
-@media (max-width:860px){.steps3{grid-template-columns:1fr;gap:36px;margin-top:44px}}
+/* results */
+.results{position:relative;background:var(--night);color:#fff;padding-block:130px;overflow:hidden}
+.results .bg{position:absolute;inset:-10% 0;background:url(img/s-night.webp) center 30%/cover;opacity:.4;will-change:transform}
+.results > .wrap{position:relative}
+.results .sec-head p{color:rgba(255,255,255,.72)}
+.results .kicker{color:var(--gold)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
+.tabs button{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;font-size:14.5px}
+.tabs button[aria-selected="true"]{background:#fff;color:var(--night)}
+.res-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:56px}
+.res-grid b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(52px,6.4vw,96px);line-height:1;letter-spacing:-0.04em;font-variant-numeric:tabular-nums}
+.res-grid b i{font-style:normal;color:var(--gold);font-size:.5em;vertical-align:.5em;margin-left:4px}
+.res-grid span{display:block;margin-top:14px;font-size:15px;color:rgba(255,255,255,.75);max-width:26ch}
+.results .note{margin-top:48px;color:rgba(255,255,255,.6);font-size:14px}
+@media (max-width:760px){.res-grid{grid-template-columns:1fr;gap:40px}}
 
-/* pathways: pinned horizontal track */
-.dest{height:calc(var(--vh) * 3)}
-.dest .stage{background:var(--cream);color:var(--ink);place-items:stretch;text-align:left}
-.dest .inner{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);min-width:0;height:100%;padding-block:110px 48px}
-.dest .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
-.dest h2{font-size:clamp(40px,5.4vw,76px);line-height:1}
-.dest .head p{color:var(--ash);max-width:34ch}
-.track{display:flex;gap:24px;margin-top:40px;will-change:transform;padding-left:max(20px,calc((100vw - 1180px)/2 + 20px));align-items:stretch;min-height:0}
-.card{flex:none;width:min(440px,78vw);height:100%;max-height:560px;border-radius:24px;overflow:hidden;position:relative;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:28px}
-.card .ph{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,10,8,.75),rgba(15,10,8,0) 55%)}
-.card:hover .ph{transform:scale(1.06)}
-.card > *:not(.ph){position:relative;z-index:1}
-.card h3{font-size:clamp(30px,3vw,40px);line-height:1.05}
-.card p{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;margin-top:10px;opacity:.9}
-.card .go{position:absolute;top:24px;right:24px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);display:grid;place-items:center;font-size:18px;z-index:1}
-.card.end{background:var(--ink);justify-content:center;align-items:flex-start}
-.card.end::after{display:none}
+/* stories: paired quotes */
+.stories{background:var(--white)}
+.pairs{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:56px;padding-bottom:14px;scrollbar-width:thin}
+.pair{flex:0 0 min(860px,88vw);scroll-snap-align:start;display:grid;grid-template-columns:1fr 1fr;border-radius:22px;overflow:hidden;background:var(--soft);min-height:420px}
+.pair .pic{position:relative;background-size:cover;background-position:center}
+.pair .txt{padding:36px;display:flex;flex-direction:column;gap:26px;justify-content:center}
+.pair q{display:block;font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.2;quotes:"\201C" "\201D"}
+.pair .who{margin-top:10px;font-size:14px;color:var(--ash)}
+.pair .coach{padding-top:22px;border-top:1px solid var(--line)}
+.pair .coach q{font-size:clamp(18px,1.7vw,21px);color:var(--ash)}
+.pair .skilltag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--flame)}
+.pairs-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+.arw{width:44px;height:44px;border-radius:50%;border:1px solid rgba(20,20,20,.25);background:transparent;font-size:18px;cursor:pointer}
+.arw:hover{background:rgba(20,20,20,.05)}
+@media (max-width:700px){.pair{grid-template-columns:1fr;flex-basis:86vw}.pair .pic{min-height:200px}.pair .txt{padding:24px}}
 
-/* stats + quote */
-.stats{position:relative;background:var(--night);color:#fff;padding-block:130px;overflow:hidden}
-.stats .bg{position:absolute;inset:-10% 0;background:url(img/s-night.webp) center 30%/cover;opacity:.45;will-change:transform}
-.stats .grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;text-align:center}
-.stats b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(52px,6.4vw,96px);line-height:1;letter-spacing:-0.04em;font-variant-numeric:tabular-nums}
-.stats span{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;display:block;margin-top:14px}
-.stats .note{position:relative;text-align:center;margin-top:48px;color:rgba(255,255,255,.7);font-size:15px}
-@media (max-width:760px){.stats .grid{grid-template-columns:1fr;gap:56px}}
-.quote{height:calc(var(--vh) * 1.6)}
-.quote .stage{place-items:center start;text-align:left}
-.quote .copy{margin-left:max(24px,7vw);max-width:560px;padding-inline:0}
-.quote .shade{background:linear-gradient(90deg,rgba(15,10,8,.72) 0%,rgba(15,10,8,.35) 40%,rgba(15,10,8,0) 65%)}
-.quote blockquote{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.4vw,60px);line-height:1.1;letter-spacing:-0.025em;text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.quote cite{display:block;font-style:normal;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:26px;opacity:.85}
-@media (max-width:760px){.quote .stage{place-items:end start}.quote .copy{margin:0 20px calc(56px + env(safe-area-inset-bottom,0px))}}
-
-/* signup */
-.join{background:var(--white)}
-.join-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end}
-.join form{display:flex;gap:10px;flex-wrap:wrap}
-.join input{flex:1;min-width:220px;padding:14px 18px;border-radius:999px;border:1px solid rgba(20,20,20,.2);background:var(--cream)}
-.join .msg{margin-top:12px;color:var(--ash);font-size:14px;min-height:1.5em}
-@media (max-width:860px){.join-grid{grid-template-columns:1fr}}
+/* coaches */
+.coaches{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.coaches::before{content:"";position:absolute;inset:0;background:url(img/m-priya.webp) 70% center/cover;opacity:.55}
+.coaches::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,20,16,.95) 0%,rgba(13,20,16,.7) 45%,rgba(13,20,16,0) 80%)}
+.coaches > .wrap{position:relative;z-index:1}
+.coaches .sec-head p{color:rgba(255,255,255,.78)}
+.coaches .kicker{color:var(--gold)}
+.coaches ul{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:12px;max-width:520px}
+.coaches li{display:flex;gap:14px;color:rgba(255,255,255,.86)}
+.coaches li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--flame) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat}
+.coaches .btn{margin-top:36px}
+@media (max-width:760px){.coaches::after{background:linear-gradient(0deg,rgba(13,20,16,.95) 0%,rgba(13,20,16,.8) 60%,rgba(13,20,16,.5) 100%)}}
 
 /* final */
 .final{height:calc(var(--vh) * 1.8)}
 .final .shade{background:radial-gradient(ellipse 60% 40% at center 45%,rgba(30,20,15,.42),rgba(30,20,15,.08) 100%)}
-.final .copy{margin-bottom:24vh}
-.final h2{font-size:clamp(64px,11vw,168px);line-height:.92;letter-spacing:-0.045em;text-shadow:0 4px 40px rgba(0,0,0,.3)}
+.final .copy{margin-bottom:18vh}
+.final h2{font-size:clamp(56px,9.4vw,148px);line-height:.94;letter-spacing:-0.045em;text-shadow:0 4px 40px rgba(0,0,0,.3)}
+.final .small{font-size:14px;opacity:.85;margin-top:26px}
 
 footer{background:var(--cream);border-top:1px solid var(--line);font-size:14px;color:var(--ash)}
 footer .wrap{padding-block:44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
@@ -186,6 +269,8 @@ footer .brand{color:var(--ink)}
 .fcta{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:80;box-shadow:0 14px 34px -10px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .35s,transform .35s}
 .fcta.on{opacity:1;transform:none;pointer-events:auto}
 @media (max-width:520px){.fcta{left:16px;right:16px}}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
 
 /* reveal */
 .js [data-rv]{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1),filter 1s ease}
@@ -193,6 +278,7 @@ footer .brand{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .js [data-rv]:not(.in){opacity:1;transform:none;filter:none}
+  .rot span{transition:none}
 }
 </style>
 </head>
@@ -200,190 +286,227 @@ footer .brand{color:var(--ink)}
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><i></i>Bekome</a>
+    <a class="brand" href="#top"><i></i>Become</a>
     <nav class="menu" aria-label="Main">
-      <a href="#features">Why Bekome</a>
+      <a href="#skills">Skills</a>
       <a href="#how">How it works</a>
-      <a href="#paths">Paths</a>
-      <a href="#join">Join</a>
+      <a href="#results">Results</a>
+      <a href="#stories">Stories</a>
+      <a href="#coaches">For coaches</a>
     </nav>
-    <div class="r"><a class="btn" href="#join">Get started</a></div>
+    <div class="r"><a class="l" href="#" data-toast="Sign in opens in the live product.">Sign in</a><a class="btn" href="#final">Set your goal</a></div>
   </div>
 </header>
 
 <div class="progress" id="progress"></div>
 <nav class="dots" id="dots" aria-label="Sections">
   <a href="#top" aria-label="Start"></a>
-  <a href="#features" aria-label="Why Bekome"></a>
+  <a href="#skills" aria-label="Skills"></a>
+  <a href="#problem" aria-label="The problem"></a>
+  <a href="#solution" aria-label="The solution"></a>
   <a href="#how" aria-label="How it works"></a>
-  <a href="#paths" aria-label="Paths"></a>
-  <a href="#join" aria-label="Join"></a>
-  <a href="#final" aria-label="Start now"></a>
+  <a href="#proven" aria-label="Proven live"></a>
+  <a href="#results" aria-label="Results"></a>
+  <a href="#stories" aria-label="Stories"></a>
+  <a href="#coaches" aria-label="For coaches"></a>
+  <a href="#final" aria-label="Set your goal"></a>
 </nav>
 
 <main id="top">
 
-<!-- HERO: two-stage crossfade (night sky with stars, then clouds). PLACEHOLDER copy. -->
+<!-- 1. HERO -->
 <section class="scene hero" id="hero" data-dark>
   <div class="stage">
     <div class="layer" id="h1" style="background-image:url(img/s-night.webp)"><video id="heroVid" src="vid/hero-sky.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
     <canvas id="stars" aria-hidden="true"></canvas>
     <div class="layer" id="h2" style="background-image:url(img/s-clouds.webp);opacity:0"><video src="vid/clouds-loop.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
     <div class="shade" style="background:radial-gradient(ellipse at center,rgba(5,10,8,.35),rgba(5,10,8,0) 70%)"></div>
-    <div class="copy" id="hc1">
-      <h1>Become who you're meant to be.</h1>
-    </div>
-    <div class="c2" id="hc2">
-      <div class="copy" style="color:#1d1a17">
-        <h2>One step at a time. Starting today.</h2>
-      </div>
-    </div>
+    <div class="copy" id="hc1"><h1>Become the best you can&nbsp;be.</h1></div>
+    <div class="c2" id="hc2"><div class="copy" style="color:#1d1a17"><h2>A faster, cheaper way to learn real-life skills.</h2></div></div>
     <div class="hero-cta" id="heroCta">
-      <div class="btns">
-        <a class="btn" href="#join">Get started</a>
-        <a class="btn ghost" href="#how">See how it works</a>
-      </div>
-      <p class="promise">Small steps. Real change.</p>
+      <div class="btns"><a class="btn" href="#final">Set your goal</a><a class="btn ghost" href="#how">See how it works</a></div>
+      <p class="promise">Set your goal. We get you there, and prove it in the real world.</p>
     </div>
   </div>
 </section>
 
-<!-- STATEMENT + CHAPTERS. PLACEHOLDER copy and art. -->
-<section class="scene storm" id="features" data-dark>
+<!-- 2. PROOF STRIP. PLACEHOLDER figures. -->
+<section class="proof" aria-label="Become in numbers">
+  <div class="wrap">
+    <div class="grid">
+      <div data-rv><b data-count="1.2" data-dec="1" data-suffix="M">1.2M</b><span>learners</span></div>
+      <div data-rv style="transition-delay:.08s"><b data-count="9">9</b><span>skills, from flying to tennis</span></div>
+      <div data-rv style="transition-delay:.16s"><b data-count="3.4" data-dec="1" data-suffix="M">3.4M</b><span>live sessions planned and reviewed</span></div>
+      <div data-rv style="transition-delay:.24s"><b data-count="8000" data-suffix="+">8,000+</b><span>partner coaches and schools</span></div>
+    </div>
+    <p class="note"><span class="sample">Sample</span> Placeholder figures for the draft.</p>
+  </div>
+</section>
+
+<!-- 3. SKILLS -->
+<section class="sec skills" id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Skills</p>
+      <h2 data-rv>What do you want to become?</h2>
+      <p>Pick a skill with a real coach and a real test. Become plans everything in between.</p>
+    </div>
+    <div class="skill-grid" id="skillGrid"></div>
+    <div class="under"><p>One loop. Many skills. If it has a coach and a real test, Become works for it.</p><a class="btn line" href="#how">See how it works</a></div>
+  </div>
+</section>
+
+<!-- 4. THE PROBLEM -->
+<section class="sec problem" id="problem">
+  <div class="wrap">
+    <p class="kicker">The problem</p>
+    <h2 style="margin-top:14px" data-rv>Not everything can be learned on <span class="rot" id="rot"><span class="on">YouTube.</span><span>TikTok.</span><span>a mobile app.</span></span></h2>
+    <div class="prob-grid">
+      <p data-rv>You can watch a thousand videos about a serve, a landing or a parallel park. You still have to do it for real, with someone who knows. And an hour a week with a coach isn't enough on its own. So learning a real skill takes longer and costs more than it should, and many people quit.</p>
+      <div class="week" data-rv aria-label="Hours in a week">
+        <div class="row"><b>2</b><div style="flex:1"><div class="bar" style="width:4%"></div></div><span class="lab">hours with a coach</span></div>
+        <div class="row"><b>166</b><div style="flex:1"><div class="bar off" style="width:100%"></div></div><span class="lab">on your own</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. THE SOLUTION -->
+<section class="scene storm" id="solution" data-dark>
   <div class="stage">
     <div class="layer art-a"></div>
     <div class="shade"></div>
-    <div class="copy"><h2>Growth is a practice, not a moment.</h2></div>
+    <div class="copy">
+      <h2>Online and instruction, blended. Guided by AI. Based on data.</h2>
+      <p>Other agents work for you. Ours works on you.</p>
+    </div>
   </div>
 </section>
 <div class="chapters">
   <section class="scene chapter" data-dark>
     <div class="stage">
-      <div class="layer art-b"></div>
-      <div class="shade"></div>
-      <div class="copy"><h2>Start where you are</h2><p>A short check-in shows where you stand today and what matters most to you.</p></div>
-      <div class="count">1 / 4</div>
+      <div class="layer art-b"></div><div class="shade"></div>
+      <div class="copy"><h2>Blend online and instruction</h2><p>Practice online whenever you have time. Spend your lessons with a real coach on what only they can teach.</p></div>
+      <p class="ph-note">Placeholder photo: learner practicing at home on a laptop or sim, late evening light.</p>
+      <div class="count">1 / 3</div>
     </div>
   </section>
   <section class="scene chapter" data-dark>
     <div class="stage">
-      <div class="layer art-c"></div>
-      <div class="shade"></div>
-      <div class="copy"><h2>A plan that fits your life</h2><p>Daily steps sized to your time and energy. Nothing you can't keep up.</p></div>
-      <div class="count">2 / 4</div>
+      <div class="layer art-c"></div><div class="shade"></div>
+      <div class="copy"><h2>Guided by AI</h2><p>An agent that works on you, not for you. It picks your next step, sized to the time you have.</p></div>
+      <p class="ph-note">Placeholder photo: phone in hand showing the next exercise, face lit by the screen.</p>
+      <div class="count">2 / 3</div>
     </div>
   </section>
   <section class="scene chapter" data-dark>
     <div class="stage">
-      <div class="layer art-d"></div>
-      <div class="shade"></div>
-      <div class="copy"><h2>Guidance when you need it</h2><p>Real people and smart tools in your corner, so you never stall alone.</p></div>
-      <div class="count">3 / 4</div>
-    </div>
-  </section>
-  <section class="scene chapter" data-dark>
-    <div class="stage">
-      <div class="layer art-a" style="background-position:80% 20%"></div>
-      <div class="shade"></div>
-      <div class="copy"><h2>Progress you can see</h2><p>Every step is recorded, so you know how far you've come.</p></div>
-      <div class="count">4 / 4</div>
+      <div class="layer art-d"></div><div class="shade"></div>
+      <div class="copy"><h2>Based on data</h2><p>Your coach's notes, your sim, your scores, your video. Every step is planned from what you actually did.</p></div>
+      <p class="ph-note">Placeholder photo: coach and learner reviewing video together after a session.</p>
+      <div class="count">3 / 3</div>
     </div>
   </section>
 </div>
 
-<section class="props-sec" id="why">
+<!-- 6. THE LOOP -->
+<section class="scene loop" id="how">
+  <div class="stage">
+    <div class="wrap loop-in">
+      <div class="copyl">
+        <p class="kicker">How it works</p>
+        <h2>One loop. Your goal at the center.</h2>
+        <ol class="steps" id="steps">
+          <li><h3>Set your goal</h3><p>In your own words. Fly across Africa in your own plane. Play a club tournament. Pass your driving test.</p></li>
+          <li><h3>Get your key results</h3><p>Become breaks the goal into milestones you can measure. One at a time.</p></li>
+          <li><h3>Practice between lessons</h3><p>Tell it how much time you have. It gives you the next exercise: a video, a drill, a sim session, a short read.</p></li>
+          <li><h3>Go live</h3><p>The real lesson, the real flight, the real match. You arrive ready for what only your coach can teach.</p></li>
+          <li><h3>Review and repeat</h3><p>Become collects your coach's notes and your data, and plans the next practice. Each live session is better than the last.</p></li>
+        </ol>
+      </div>
+      <div class="ring" aria-hidden="true">
+        <svg viewBox="-60 -60 520 520" id="ringSvg"></svg>
+        <div class="mid"><div><b id="ringBig">Your goal</b><span id="ringSmall">Step 1 of 5</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PROVEN IN THE REAL WORLD -->
+<section class="scene quote" id="proven" data-dark>
+  <div class="stage">
+    <div class="layer" style="background-image:url(img/s-solo.webp);background-position:center 30%"></div>
+    <div class="shade"></div>
+    <div class="copy">
+      <h2>Other apps grade you inside the app. We measure you where it counts.</h2>
+      <p>Streaks and badges don't fly a plane or win a match. Every key result in Become is confirmed by a real coach or a real test.</p>
+      <div class="tests"><span>Checkride</span><span>Rating</span><span>Handicap</span><span>Driving test</span><span>Graded exam</span></div>
+      <span class="live">Learning for live.</span>
+    </div>
+  </div>
+</section>
+
+<!-- 8. THREE PARTS -->
+<section class="props-sec" id="parts">
   <div class="bg" data-par="0.15"></div>
   <div class="wrap">
+    <div class="sec-head"><p class="kicker">What you get</p><h2 data-rv>Human mentors. Real data. Daily focus.</h2></div>
     <div class="props">
-      <div class="prop" data-rv><span class="mark"></span><h3>Clear<br>direction</h3><p>Know what to do next, every day.</p></div>
-      <div class="prop" data-rv style="transition-delay:.12s"><span class="mark"></span><h3>Less<br>friction</h3><p>Built around your schedule, not the other way around.</p></div>
-      <div class="prop" data-rv style="transition-delay:.24s"><span class="mark"></span><h3>Lasting<br>change</h3><p>Habits that stick after the first month.</p></div>
+      <div class="prop" data-rv><span class="mark"></span><h3>Human<br>mentors</h3><p>The best coaches in each skill wrote the paths. Your own coach stays in charge of the live sessions.</p></div>
+      <div class="prop" data-rv style="transition-delay:.12s"><span class="mark"></span><h3>Real<br>data</h3><p>Sims, apps, score cards, video. Become reads what you actually did, not what you clicked.</p></div>
+      <div class="prop" data-rv style="transition-delay:.24s"><span class="mark"></span><h3>Daily<br>focus</h3><p>One clear next step, sized to the time you have. Only when you ask for it.</p></div>
     </div>
+    <p class="line" data-rv>Human where it matters. Data-driven everywhere else.</p>
   </div>
 </section>
 
-<section class="sec how3" id="how">
+<!-- 9. RESULTS. PLACEHOLDER figures. -->
+<section class="results" id="results" data-dark>
+  <div class="bg" data-par="0.2"></div>
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Results</p><h2 data-rv>Fewer lessons. Less money. Real results.</h2><p>Every number confirmed by a real test, not by us.</p></div>
+    <div class="tabs" role="tablist" id="resTabs"></div>
+    <div class="res-grid" id="resGrid" role="tabpanel"></div>
+    <p class="note"><span class="sample">Sample</span> Placeholder figures for the draft.</p>
+  </div>
+</section>
+
+<!-- 10. STORIES. PLACEHOLDER quotes. -->
+<section class="sec stories" id="stories">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Stories</p><h2 data-rv>Learner and coach. Side by side.</h2><p>The learner arrives prepared. The coach spends the hour on what only they can teach.</p></div>
+    <div class="pairs" id="pairs"></div>
+    <div class="pairs-nav"><button class="arw" type="button" id="pPrev" aria-label="Previous story">&#8592;</button><button class="arw" type="button" id="pNext" aria-label="Next story">&#8594;</button></div>
+  </div>
+</section>
+
+<!-- 11. FOR COACHES AND SCHOOLS -->
+<section class="sec coaches" id="coaches" data-dark>
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker">How it works</p>
-      <h2 data-rv>Three steps. No guesswork.</h2>
-      <p>PLACEHOLDER. Replace with Bekome's real flow.</p>
+      <p class="kicker">For coaches and schools</p>
+      <h2 data-rv>Your students, ready for every lesson.</h2>
+      <p>Become doesn't replace coaches. It makes every hour with them count.</p>
     </div>
-    <div class="steps3">
-      <div class="step3" data-rv><span class="n">01</span><h3>Check in</h3><p>Answer a few questions about where you are and where you want to go.</p></div>
-      <div class="step3" data-rv style="transition-delay:.1s"><span class="n">02</span><h3>Get your plan</h3><p>A personal path with small, concrete steps for each week.</p></div>
-      <div class="step3" data-rv style="transition-delay:.2s"><span class="n">03</span><h3>Grow</h3><p>Track progress, adjust as life changes, and keep going.</p></div>
-    </div>
+    <ul>
+      <li>Students arrive knowing what they practiced and where they struggled.</li>
+      <li>You stay in charge of the live session.</li>
+      <li>See their progress between lessons.</li>
+    </ul>
+    <a class="btn" href="#" data-toast="Partner sign-up opens in the live product.">Partner with us</a>
   </div>
 </section>
 
-<!-- PATHS: pinned horizontal scroll track. PLACEHOLDER. -->
-<section class="scene dest" id="paths">
-  <div class="stage">
-    <div class="inner">
-      <div class="wrap head">
-        <h2>Pick your path.</h2>
-        <p>Start with one. Add more when you're ready.</p>
-      </div>
-      <div class="track" id="track">
-        <a class="card" href="#join"><span class="ph art-b"></span><span class="go">&#8594;</span><h3>Body</h3><p>Energy, sleep, movement</p></a>
-        <a class="card" href="#join"><span class="ph art-c"></span><span class="go">&#8594;</span><h3>Mind</h3><p>Focus, calm, resilience</p></a>
-        <a class="card" href="#join"><span class="ph art-d"></span><span class="go">&#8594;</span><h3>Work</h3><p>Skills, career, purpose</p></a>
-        <a class="card" href="#join"><span class="ph art-a"></span><span class="go">&#8594;</span><h3>Connection</h3><p>Family, friends, community</p></a>
-        <a class="card end" href="#join"><h3>Not sure where to start?</h3><p>Take the check-in and we'll suggest a path.</p></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="stats" data-dark>
-  <div class="bg" data-par="0.2"></div>
-  <div class="wrap grid">
-    <div data-rv><b data-count="10" data-suffix=" min">10 min</b><span>A day is enough</span></div>
-    <div data-rv style="transition-delay:.1s"><b data-count="21" data-suffix=" days">21 days</b><span>To your first habit</span></div>
-    <div data-rv style="transition-delay:.2s"><b data-count="100" data-suffix="%">100%</b><span>Yours to keep</span></div>
-  </div>
-  <p class="note wrap">PLACEHOLDER figures. Replace with Bekome's real numbers.</p>
-</section>
-
-<section class="scene quote" data-dark>
-  <div class="stage">
-    <div class="layer art-d" style="background-position:30% 60%"></div>
-    <div class="shade"></div>
-    <div class="copy">
-      <!-- PLACEHOLDER testimonial -->
-      <blockquote>"I stopped waiting for the right moment. Bekome made the next step obvious."</blockquote>
-      <cite>Sample member</cite>
-    </div>
-  </div>
-</section>
-
-<section class="sec join" id="join">
-  <div class="wrap join-grid">
-    <div class="sec-head">
-      <p class="kicker">Get started</p>
-      <h2 data-rv>Be first to try Bekome.</h2>
-      <p>Join the list and we'll let you know when your spot opens.</p>
-    </div>
-    <div>
-      <form id="joinForm" novalidate>
-        <label for="email" style="position:absolute;left:-9999px">Email</label>
-        <input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-        <button class="btn" type="submit">Join the list</button>
-      </form>
-      <p class="msg" id="joinMsg" role="status" aria-live="polite"></p>
-    </div>
-  </div>
-</section>
-
+<!-- 12. CLOSING -->
 <section class="scene final" id="final" data-dark>
   <div class="stage">
-    <div class="layer" id="finalLayer" style="background-image:url(img/s-clouds.webp)"></div>
+    <div class="layer" style="background-image:url(img/s-clouds.webp)"></div>
     <div class="shade"></div>
     <div class="copy">
-      <h2>Bekome.</h2>
-      <p>Small steps. Real change. Starting today.</p>
-      <div class="btns"><a class="btn" href="#join">Get started</a><a class="btn ghost" href="#how">How it works</a></div>
+      <h2>Become the best you can be.</h2>
+      <p>Pick a goal. Practice smart. Prove it live.</p>
+      <div class="btns"><a class="btn" href="#" data-toast="Goal setup opens in the live product.">Set your goal</a><a class="btn ghost" href="#skills">Browse skills</a></div>
+      <p class="small">Works in the AI tools you already use, like Claude. Your data stays yours.</p>
     </div>
   </div>
 </section>
@@ -392,111 +515,163 @@ footer .brand{color:var(--ink)}
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="#top"><i></i>Bekome</a>
-    <nav aria-label="Footer"><a href="#features">Why Bekome</a><a href="#how">How it works</a><a href="#paths">Paths</a><a href="#join">Join</a></nav>
-    <span>Draft &#183; placeholder copy</span>
+    <a class="brand" href="#top"><i></i>Become</a>
+    <nav aria-label="Footer"><a href="#skills">Skills</a><a href="#how">How it works</a><a href="#results">Results</a><a href="#stories">Stories</a><a href="#coaches">For coaches</a></nav>
+    <span>Draft v1 &#183; placeholder images and figures</span>
   </div>
 </footer>
 
-<a class="btn fcta" id="fcta" href="#join">Get started</a>
+<a class="btn fcta" id="fcta" href="#final">Set your goal</a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-(function(){
-  var root=document.documentElement; root.classList.add('js');
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var vh=window.innerHeight;
-  var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
-  var ease=function(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2};
-  var range=function(p,a,b){return ease(clamp((p-a)/(b-a),0,1))};
+{
+/* PLACEHOLDER content: photo briefs follow the people-centric, high-production direction. */
+const SKILLS=[
+  {n:'Pilot',g:'Fly solo, then get your license',t:'FAA checkride',img:'img/s-instr.webp'},
+  {n:'Tennis',g:'Move up a level',t:'UTR or DUPR rating',art:'art-f',ph:'Player mid-serve, coach in soft focus'},
+  {n:'Golfer',g:'Break 90',t:'Handicap',art:'art-b',ph:'Hands and club at the top of the swing'},
+  {n:'Driver',g:'Pass your test first time',t:'Driving test',art:'art-c',ph:'Young driver, instructor in the passenger seat'},
+  {n:'Skier',g:'Ski black runs with confidence',t:'Level test',art:'art-e',ph:'Skier carving fresh snow, instructor behind'},
+  {n:'Tradesperson',g:'Get licensed',t:'Licensing exam',art:'art-d',ph:'Electrician at work, mentor checking the panel'},
+  {n:'Musician',g:'Pass your next grade',t:'Graded exam',art:'art-a',ph:'Cellist in rehearsal, teacher leaning in'},
+  {n:'Speaker',g:'Speak with confidence',t:'CEFR or IELTS exam',art:'art-f',ph:'Two people in a cafe, mid-conversation'}
+];
+const RESULTS={
+  Flying:[['30','%','fewer flights to first solo'],['20','%','fewer hours to a license'],['1,400','$','saved per goal on average']],
+  Tennis:[['1','','rating level up in 4 months on average'],['2x','','more practice between lessons'],['600','$','saved per season on lessons']],
+  Driving:[['85','%','pass first time'],['6','','fewer lessons on average'],['400','$','saved per learner']]
+};
+const PAIRS=[
+  {s:'Flying',img:'img/s-instr.webp',l:"I used to show up and hope. Now I tell my instructor what I need from the flight.",lw:'Sample learner, student pilot',c:"My students arrive prepared. I spend the hour on what only I can teach.",cw:'Sample coach, flight instructor'},
+  {s:'Tennis',art:'art-f',l:"I knew exactly which shot to work on before every lesson.",lw:'Sample learner, club player',c:"We stopped repeating the same drill. Every lesson moves forward.",cw:'Sample coach, tennis pro'},
+  {s:'Driving',art:'art-c',l:"Ten minutes a day on the app, then the lesson felt easy.",lw:'Sample learner, new driver',c:"They know the theory before we drive. We use the car for driving.",cw:'Sample coach, driving instructor'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-  /* signup (no backend yet) */
-  document.getElementById('joinForm').addEventListener('submit',function(e){e.preventDefault();
-    var v=document.getElementById('email').value.trim(),m=document.getElementById('joinMsg');
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){m.textContent='Enter a valid email.';return}
-    m.textContent='Thanks. Sign-ups are not stored yet in this draft.';});
+const root=document.documentElement; root.classList.add('js');
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let vh=window.innerHeight;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const range=(p,a,b)=>ease(clamp((p-a)/(b-a),0,1));
 
-  /* stars */
-  var cv=document.getElementById('stars'),ctx=cv.getContext('2d'),stars=[],dpr=Math.min(2,window.devicePixelRatio||1),starsOn=true;
-  function sizeStars(){cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;stars=[];var n=Math.round(cv.clientWidth*cv.clientHeight/5200);
-    for(var i=0;i<n;i++)stars.push({x:Math.random()*cv.width,y:Math.random()*cv.height*.8,r:(Math.random()*1.3+.3)*dpr,p:Math.random()*6.28,s:.6+Math.random()*1.6,g:Math.random()<.25});}
-  function drawStars(t){if(!starsOn){requestAnimationFrame(drawStars);return}
-    ctx.clearRect(0,0,cv.width,cv.height);
-    for(var i=0;i<stars.length;i++){var s=stars[i],a=.35+.65*Math.abs(Math.sin(s.p+t*.001*s.s));
-      ctx.fillStyle=s.g?'rgba(242,194,122,'+a+')':'rgba(255,255,255,'+(a*.8)+')';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,6.283);ctx.fill();}
-    requestAnimationFrame(drawStars);}
-  sizeStars(); if(!reduce)requestAnimationFrame(drawStars); else drawStars(0);
-  var heroVid=document.getElementById('heroVid'); if(reduce&&heroVid){heroVid.removeAttribute('autoplay');heroVid.pause();}
+/* toast */
+const toastEl=document.getElementById('toast');let tt;
+const toast=m=>{toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('on'),2800)};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-toast]');if(t){e.preventDefault();toast(t.getAttribute('data-toast'))}});
 
-  var nav=document.getElementById('nav'),heroCta=document.getElementById('heroCta'),hero=document.getElementById('hero'),h1=document.getElementById('h1'),h2=document.getElementById('h2'),hc1=document.getElementById('hc1'),hc2=document.getElementById('hc2');
-  var chapters=[].slice.call(document.querySelectorAll('.chapter'));
-  var scenes=[].slice.call(document.querySelectorAll('.storm,.quote,.final'));
-  var dest=document.getElementById('paths'),track=document.getElementById('track');
-  var pars=[].slice.call(document.querySelectorAll('[data-par]'));
-  var prog=document.getElementById('progress'),dots=document.getElementById('dots');
-  var dotLinks=[].slice.call(dots.querySelectorAll('a'));
-  var dotTargets=dotLinks.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  var counters=[].slice.call(document.querySelectorAll('[data-count]')),counted=false;
-  var darkEls=[].slice.call(document.querySelectorAll('[data-dark]'));
-  var hideFcta=[document.getElementById('join'),document.getElementById('final')];
-  var sy=window.scrollY,off=0;
-  function R(el){var r=el.getBoundingClientRect();return {top:r.top+off,height:r.height,bottom:r.bottom+off}}
-  function prog01(el){var r=R(el);var len=r.height-vh;return len>0?clamp(-r.top/len,0,1):0}
-  function frame(){
-    var y=window.scrollY;
-    var p=prog01(hero);
-    if(!reduce){h1.style.transform='scale('+(1+p*.18)+')';h2.style.transform='scale('+(1.12-p*.12)+')';}
-    var x=range(p,.3,.62);
-    h2.style.opacity=x; cv.style.opacity=(1-x)*.45; starsOn=x<1;
-    if(heroVid){if(x>=1&&!heroVid.paused)heroVid.pause();else if(x<1&&heroVid.paused&&!reduce)heroVid.play().catch(function(){});}
-    hc1.style.opacity=1-range(p,.12,.36); hc1.style.transform='translateY('+(-p*80)+'px)'; hc1.style.filter='blur('+(range(p,.12,.36)*8)+'px)';
-    var co=1-range(p,.8,.97); heroCta.style.opacity=co; heroCta.style.transform='translateY('+((1-co)*-30)+'px)'; heroCta.style.pointerEvents=co<.2?'none':'auto';
-    var hideF=hideFcta.some(function(el){var r=el.getBoundingClientRect();return r.top<vh*.9&&r.bottom>vh*.1});
-    document.getElementById('fcta').classList.toggle('on',co<.2&&!hideF);
-    var c2=range(p,.55,.78); hc2.style.opacity=c2; hc2.style.transform='translateY('+((1-c2)*40)+'px)';
-    chapters.forEach(function(ch,i){
-      var rr=ch.getBoundingClientRect(),r=R(ch),st=ch.firstElementChild,layer=st.querySelector('.layer'),copy=st.querySelector('.copy');
-      var enter=i===0?1:clamp((vh-r.top)/(vh*.85),0,1);
-      st.style.opacity=ease(enter);
-      st.style.transform=(i>0&&rr.top>0)?'translate3d(0,'+(-rr.top)+'px,0)':'none';
-      var local=clamp((-r.top+vh)/(r.height),0,1);
-      if(!reduce){layer.style.transform='scale('+(1.16-local*.16)+')';
-        var cin=range(enter,.35,1); copy.style.opacity=cin; copy.style.transform='translateY('+((1-cin)*50)+'px)'; copy.style.filter='blur('+((1-cin)*10)+'px)';}
-    });
-    scenes.forEach(function(sc){var layer=sc.querySelector('.layer'),copy=sc.querySelector('.copy');
-      var r=R(sc);var enter=clamp((vh-r.top)/vh,0,1);var whole=clamp((vh-r.top)/(r.height+vh),0,1);
-      if(!reduce){layer.style.transform='scale('+(sc.id==='final'?(1+whole*.18):(1.14-whole*.14))+')';
-        var c=range(enter,.45,1);copy.style.opacity=c;copy.style.transform='translateY('+((1-c)*40)+'px) scale('+(sc.id==='final'?(.92+c*.08):1)+')';}
-    });
-    var dp=prog01(dest);
-    var maxX=Math.max(0,track.scrollWidth-window.innerWidth+40);
-    track.style.transform='translateX('+(-dp*maxX)+'px)';
-    pars.forEach(function(el){if(reduce)return;var r=R(el.parentElement);var k=parseFloat(el.dataset.par);el.style.transform='translateY('+((r.top+r.height/2-vh/2)*-k)+'px)';});
-    [].forEach.call(document.querySelectorAll('[data-rv]:not(.in)'),function(el){if(el.getBoundingClientRect().top<vh*.88)el.classList.add('in')});
-    if(!counted){var s=document.querySelector('.stats').getBoundingClientRect();if(s.top<vh*.75){counted=true;runCount();}}
-    var docH=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+(docH>0?y/docH:0)+')';
-    var mid=darkEls.some(function(el){var r=el.getBoundingClientRect();return r.top<=vh/2&&r.bottom>=vh/2});
-    dots.classList.toggle('dark',!mid);
-    var navDark=darkEls.some(function(el){var r=el.getBoundingClientRect();return r.top<=34&&r.bottom>=34});
-    nav.classList.toggle('solid',!navDark);
-    var on=0;dotTargets.forEach(function(t,i){if(t&&t.getBoundingClientRect().top<=vh*.5)on=i});
-    dotLinks.forEach(function(a,i){a.classList.toggle('on',i===on)});
-  }
-  function runCount(){counters.forEach(function(el){var to=+el.dataset.count,suf=el.dataset.suffix||'',t0=null;
-    if(reduce)return;
-    function step(t){if(!t0)t0=t;var k=clamp((t-t0)/1600,0,1),v=Math.round(to*ease(k));el.textContent=v.toLocaleString('en-US')+suf;if(k<1)requestAnimationFrame(step)}
-    requestAnimationFrame(step);});}
-  var running=false,lastW=window.innerWidth;
-  function loop(){var y=window.scrollY;
-    if(reduce){sy=y}else{sy+=(y-sy)*0.12; if(Math.abs(y-sy)<0.4)sy=y;}
-    off=y-sy; frame();
-    if(sy!==y){requestAnimationFrame(loop)}else{running=false}}
-  function kick(){if(!running){running=true;requestAnimationFrame(loop)}}
-  window.addEventListener('scroll',kick,{passive:true});
-  window.addEventListener('resize',function(){var w=window.innerWidth,h=window.innerHeight;
-    var wc=w!==lastW;if(wc||Math.abs(h-vh)>160){lastW=w;vh=h;if(wc)sizeStars();}
-    kick()});
-  frame();
-})();
+/* skills */
+document.getElementById('skillGrid').innerHTML=SKILLS.map((s,i)=>'<a class="skill" href="#" data-toast="The '+esc(s.n.toLowerCase())+' page is next." data-rv style="transition-delay:'+(i%4*.07)+'s">'+
+  (s.img?'<span class="pic" style="background-image:url('+s.img+')"></span>':'<span class="pic '+s.art+'"></span><span class="ph-note">Placeholder: '+esc(s.ph)+'</span>')+
+  '<span class="go" aria-hidden="true">&#8594;</span><h3>'+esc(s.n)+'</h3><p class="goal">'+esc(s.g)+'</p><p class="test">'+esc(s.t)+'</p></a>').join('');
+
+/* rotating word */
+const rot=[...document.querySelectorAll('#rot span')];let ri=0;
+if(!reduce)setInterval(()=>{rot[ri].classList.remove('on');ri=(ri+1)%rot.length;rot[ri].classList.add('on')},2200);
+
+/* results tabs */
+const tabs=document.getElementById('resTabs'),rg=document.getElementById('resGrid');
+function showRes(k){[...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k?'true':'false'));
+  rg.innerHTML=RESULTS[k].map(r=>'<div><b>'+(r[1]==='$'?'<i>$</i>':'')+esc(r[0])+(r[1]==='%'?'<i>%</i>':'')+'</b><span>'+esc(r[2])+'</span></div>').join('')}
+tabs.innerHTML=Object.keys(RESULTS).map(k=>'<button type="button" role="tab" data-k="'+k+'">'+k+'</button>').join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showRes(b.dataset.k)});
+showRes('Flying');
+
+/* stories */
+const pairs=document.getElementById('pairs');
+pairs.innerHTML=PAIRS.map(p=>'<article class="pair"><div class="pic '+(p.art||'')+'"'+(p.img?' style="background-image:url('+p.img+')"':'')+'>'+(p.art?'<span class="ph-note">Placeholder photo: '+esc(p.s.toLowerCase())+' learner with their coach</span>':'')+'</div>'+
+  '<div class="txt"><span class="skilltag">'+esc(p.s)+' <span class="sample">Sample</span></span><div><q>'+esc(p.l)+'</q><p class="who">'+esc(p.lw)+'</p></div>'+
+  '<div class="coach"><q>'+esc(p.c)+'</q><p class="who">'+esc(p.cw)+'</p></div></div></article>').join('');
+const pstep=d=>{const c=pairs.querySelector('.pair');pairs.scrollBy({left:d*(c?c.getBoundingClientRect().width+20:400),behavior:reduce?'auto':'smooth'})};
+document.getElementById('pPrev').addEventListener('click',()=>pstep(-1));
+document.getElementById('pNext').addEventListener('click',()=>pstep(1));
+
+/* loop ring */
+const LABELS=['Goal','Key results','Practice','Go live','Review'];
+const BIG=['Your goal','One milestone at a time','The next exercise','The live session','Better each time'];
+const svg=document.getElementById('ringSvg'),R=170,C=200,CIRC=2*Math.PI*R;
+svg.innerHTML='<circle cx="200" cy="200" r="'+R+'" fill="none" stroke="rgba(20,20,20,.1)" stroke-width="2"/>'+
+  '<circle id="ringArc" cx="200" cy="200" r="'+R+'" fill="none" stroke="#e8642c" stroke-width="3" stroke-linecap="round" transform="rotate(-90 200 200)" stroke-dasharray="'+CIRC+'" stroke-dashoffset="'+CIRC+'"/>'+
+  LABELS.map((l,i)=>{const a=-Math.PI/2+i*2*Math.PI/5,x=C+R*Math.cos(a),y=C+R*Math.sin(a),tx=C+(R+34)*Math.cos(a),ty=C+(R+34)*Math.sin(a);
+    const anc=Math.abs(Math.cos(a))<.2?'middle':(Math.cos(a)>0?'start':'end');
+    return '<g class="node" data-i="'+i+'"><circle cx="'+x+'" cy="'+y+'" r="9" fill="#fbfaf6" stroke="#e8642c" stroke-width="2"/><text x="'+tx+'" y="'+(ty+5)+'" text-anchor="'+anc+'">'+l+'</text></g>'}).join('');
+const arc=document.getElementById('ringArc'),nodes=[...svg.querySelectorAll('.node')],stepsEl=[...document.querySelectorAll('#steps li')];
+const rb=document.getElementById('ringBig'),rs=document.getElementById('ringSmall');let lastStep=-1;
+function setLoop(p){const k=Math.min(4,Math.floor(p*5));arc.setAttribute('stroke-dashoffset',CIRC*(1-p));
+  if(k===lastStep)return;lastStep=k;
+  nodes.forEach((n,i)=>{n.classList.toggle('on',i<=k);n.querySelector('circle').setAttribute('fill',i<=k?'#e8642c':'#fbfaf6')});
+  stepsEl.forEach((s,i)=>s.classList.toggle('on',i===k));rb.textContent=BIG[k];rs.textContent='Step '+(k+1)+' of 5'}
+
+/* stars */
+const cv=document.getElementById('stars'),ctx=cv.getContext('2d'),dpr=Math.min(2,window.devicePixelRatio||1);let stars=[],starsOn=true;
+function sizeStars(){cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;stars=[];const n=Math.round(cv.clientWidth*cv.clientHeight/5200);
+  for(let i=0;i<n;i++)stars.push({x:Math.random()*cv.width,y:Math.random()*cv.height*.8,r:(Math.random()*1.3+.3)*dpr,p:Math.random()*6.28,s:.6+Math.random()*1.6,g:Math.random()<.25})}
+function drawStars(t){if(!starsOn){requestAnimationFrame(drawStars);return}
+  ctx.clearRect(0,0,cv.width,cv.height);
+  for(const s of stars){const a=.35+.65*Math.abs(Math.sin(s.p+t*.001*s.s));ctx.fillStyle=s.g?'rgba(242,194,122,'+a+')':'rgba(255,255,255,'+(a*.8)+')';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,6.283);ctx.fill()}
+  if(!reduce)requestAnimationFrame(drawStars)}
+sizeStars();drawStars(0);
+const heroVid=document.getElementById('heroVid');if(reduce&&heroVid){heroVid.removeAttribute('autoplay');heroVid.pause()}
+
+/* scroll engine (ported from the flight school V4 page) */
+const nav=document.getElementById('nav'),heroCta=document.getElementById('heroCta'),hero=document.getElementById('hero'),h1=document.getElementById('h1'),h2=document.getElementById('h2'),hc1=document.getElementById('hc1'),hc2=document.getElementById('hc2');
+const chapters=[...document.querySelectorAll('.chapter')],scenes=[...document.querySelectorAll('.storm,.quote,.final')];
+const loopSec=document.getElementById('how'),pars=[...document.querySelectorAll('[data-par]')];
+const prog=document.getElementById('progress'),dots=document.getElementById('dots'),dotLinks=[...dots.querySelectorAll('a')];
+const dotTargets=dotLinks.map(a=>document.querySelector(a.getAttribute('href')));
+const counters=[...document.querySelectorAll('[data-count]')];let counted=false;
+const darkEls=[...document.querySelectorAll('[data-dark],.proof')],fcta=document.getElementById('fcta');
+const hideF=[document.getElementById('final'),document.getElementById('coaches')];
+const proof=document.querySelector('.proof');
+let sy=window.scrollY,off=0;
+const Rr=el=>{const r=el.getBoundingClientRect();return {top:r.top+off,height:r.height,bottom:r.bottom+off}};
+const prog01=el=>{const r=Rr(el),len=r.height-vh;return len>0?clamp(-r.top/len,0,1):0};
+function frame(){
+  const y=window.scrollY,p=prog01(hero);
+  if(!reduce){h1.style.transform='scale('+(1+p*.18)+')';h2.style.transform='scale('+(1.12-p*.12)+')'}
+  const x=range(p,.3,.62);h2.style.opacity=x;cv.style.opacity=(1-x)*.45;starsOn=x<1;
+  if(heroVid){if(x>=1&&!heroVid.paused)heroVid.pause();else if(x<1&&heroVid.paused&&!reduce)heroVid.play().catch(()=>{})}
+  hc1.style.opacity=1-range(p,.12,.36);hc1.style.transform='translateY('+(-p*80)+'px)';hc1.style.filter='blur('+(range(p,.12,.36)*8)+'px)';
+  const co=1-range(p,.8,.97);heroCta.style.opacity=co;heroCta.style.transform='translateY('+((1-co)*-30)+'px)';heroCta.style.pointerEvents=co<.2?'none':'auto';
+  const hf=hideF.some(el=>{const r=el.getBoundingClientRect();return r.top<vh*.9&&r.bottom>vh*.1});
+  fcta.classList.toggle('on',co<.2&&!hf);
+  const c2=range(p,.55,.78);hc2.style.opacity=c2;hc2.style.transform='translateY('+((1-c2)*40)+'px)';
+  chapters.forEach((ch,i)=>{
+    const rr=ch.getBoundingClientRect(),r=Rr(ch),st=ch.firstElementChild,layer=st.querySelector('.layer'),copy=st.querySelector('.copy');
+    const enter=i===0?1:clamp((vh-r.top)/(vh*.85),0,1);
+    st.style.opacity=ease(enter);
+    st.style.transform=(i>0&&rr.top>0)?'translate3d(0,'+(-rr.top)+'px,0)':'none';
+    const local=clamp((-r.top+vh)/r.height,0,1);
+    if(!reduce){layer.style.transform='scale('+(1.16-local*.16)+')';
+      const cin=range(enter,.35,1);copy.style.opacity=cin;copy.style.transform='translateY('+((1-cin)*50)+'px)';copy.style.filter='blur('+((1-cin)*10)+'px)'}
+  });
+  scenes.forEach(sc=>{const layer=sc.querySelector('.layer'),copy=sc.querySelector('.copy'),r=Rr(sc);
+    const enter=clamp((vh-r.top)/vh,0,1),whole=clamp((vh-r.top)/(r.height+vh),0,1),fin=sc.id==='final';
+    if(!reduce){layer.style.transform='scale('+(fin?(1+whole*.18):(1.14-whole*.14))+')';
+      const c=range(enter,.45,1);copy.style.opacity=c;copy.style.transform='translateY('+((1-c)*40)+'px) scale('+(fin?(.92+c*.08):1)+')'}
+  });
+  setLoop(prog01(loopSec));
+  pars.forEach(el=>{if(reduce)return;const r=Rr(el.parentElement),k=parseFloat(el.dataset.par);el.style.transform='translateY('+((r.top+r.height/2-vh/2)*-k)+'px)'});
+  document.querySelectorAll('[data-rv]:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<vh*.88)el.classList.add('in')});
+  if(!counted&&proof.getBoundingClientRect().top<vh*.85){counted=true;runCount()}
+  const docH=document.documentElement.scrollHeight-vh;prog.style.transform='scaleX('+(docH>0?y/docH:0)+')';
+  dots.classList.toggle('dark',!darkEls.some(el=>{const r=el.getBoundingClientRect();return r.top<=vh/2&&r.bottom>=vh/2}));
+  nav.classList.toggle('solid',!darkEls.some(el=>{const r=el.getBoundingClientRect();return r.top<=34&&r.bottom>=34}));
+  let on=0;dotTargets.forEach((t,i)=>{if(t&&t.getBoundingClientRect().top<=vh*.5)on=i});
+  dotLinks.forEach((a,i)=>a.classList.toggle('on',i===on));
+}
+function runCount(){if(reduce)return;counters.forEach(el=>{const to=+el.dataset.count,dec=+(el.dataset.dec||0),suf=el.dataset.suffix||'';let t0=null;
+  const step=t=>{if(!t0)t0=t;const k=clamp((t-t0)/1600,0,1),v=to*ease(k);el.textContent=(dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US'))+suf;if(k<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step)})}
+let running=false,lastW=window.innerWidth;
+function loop(){const y=window.scrollY;if(reduce){sy=y}else{sy+=(y-sy)*.12;if(Math.abs(y-sy)<.4)sy=y}
+  off=y-sy;frame();if(sy!==y)requestAnimationFrame(loop);else running=false}
+const kick=()=>{if(!running){running=true;requestAnimationFrame(loop)}};
+window.addEventListener('scroll',kick,{passive:true});
+window.addEventListener('resize',()=>{const w=window.innerWidth,h=window.innerHeight,wc=w!==lastW;if(wc||Math.abs(h-vh)>160){lastW=w;vh=h;if(wc)sizeStars()}kick()});
+frame();
+}
 </script>
 </body>
 </html>
